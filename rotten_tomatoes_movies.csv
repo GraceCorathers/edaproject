@@ -1,0 +1,284 @@
+rotten_tomatoes_link,movie_title,content_rating,genres,original_release_date,streaming_release_date,runtime,production_company,tomatometer_status,tomatometer_rating,tomatometer_count,audience_status,audience_rating,audience_count,tomatometer_top_critics_count,tomatometer_fresh_critics_count,tomatometer_rotten_critics_count
+m/1000013-12_angry_men,12 Angry Men (Twelve Angry Men),NR,"Classics, Drama",1957-04-13,2017-01-13,95,Criterion Collection,Certified-Fresh,100,54,Upright,97,105386,6,54,0
+m/12_years_a_slave,12 Years a Slave,R,Drama,2013-10-18,2015-08-31,134,Fox Searchlight,Certified-Fresh,95,365,Upright,90,140313,64,348,17
+m/2_brothers_and_a_bride,2 Brothers & a Bride,PG-13,Comedy,2003-01-21,2017-03-08,98,Innovation Film Group,Rotten,46,13,Spilled,37,2964,6,6,7
+m/2_fast_2_furious,2 Fast 2 Furious,PG-13,"Action & Adventure, Drama, Mystery & Suspense",2003-06-06,2015-01-01,108,Universal Pictures Distributio,Rotten,36,160,Spilled,50,32791717,38,58,102
+m/charlie_brown_thanksgiving,A Charlie Brown Thanksgiving,NR,"Animation, Drama, Kids & Family",2003-01-01,,,CBS,Fresh,100,6,Upright,75,85520,2,6,0
+m/a_midsummer_nights_dream_2014,A Midsummer Night's Dream,PG,"Art House & International, Comedy",2015-06-22,2020-07-01,144,Fathom Events,Fresh,100,6,Upright,67,109,3,6,0
+m/a_simple_favor,A Simple Favor,R,Mystery & Suspense,2018-09-14,2018-12-11,117,Lionsgate,Certified-Fresh,84,247,Upright,73,6720,38,208,39
+m/1019828-star_is_born,A Star Is Born,PG,"Classics, Drama",1937-04-20,2015-08-07,111,Image Entertainment Inc.,Fresh,100,20,Upright,78,2686,5,20,0
+m/a_wrinkle_in_time_2018,A Wrinkle in Time,PG,"Action & Adventure, Drama, Kids & Family, Science Fiction & Fantasy",2018-03-09,2018-09-25,109,Walt Disney Pictures,Rotten,42,334,Spilled,26,8801,54,141,193
+m/adrift_2018,Adrift,PG-13,"Drama, Romance",2018-06-01,2018-08-21,120,STXfilms,Fresh,69,197,Upright,66,2272,37,136,61
+m/air_bud,Air Bud,PG,"Comedy, Kids & Family",1997-08-01,2015-12-13,97,Keystone Pictures,Rotten,45,22,Spilled,38,347282,4,10,12
+m/1046873-alice_in_wonderland,Alice in Wonderland,G,"Action & Adventure, Comedy, Kids & Family, Television",1999-02-28,2017-01-25,96,Artisan Entertainment,Rotten,33,6,Upright,62,24497,0,2,4
+m/1221547-alice_in_wonderland,Alice in Wonderland,PG,"Action & Adventure, Kids & Family, Science Fiction & Fantasy",2010-03-05,2015-11-23,109,Walt Disney Pictures,Rotten,51,276,Spilled,55,480238,55,141,135
+m/alice_in_wonderland_through_the_looking_glass,Alice Through the Looking Glass,PG,"Action & Adventure, Kids & Family, Science Fiction & Fantasy",2016-05-27,2016-10-18,113,Walt Disney Pictures,Rotten,29,254,Spilled,48,37874,46,74,180
+m/1000643-all_quiet_on_the_western_front,All Quiet on the Western Front,NR,Drama,,2018-04-16,156,Unknown,Fresh,100,5,Upright,69,7588,0,5,0
+m/american_assassin_2017,American Assassin,R,"Action & Adventure, Drama, Mystery & Suspense",2017-09-15,2017-11-21,111,Lionsgate and CBS Films,Rotten,34,175,Upright,60,18483,31,60,115
+m/american_hustle,American Hustle,R,Drama,2013-12-20,2014-09-07,138,Sony Pictures,Certified-Fresh,92,289,Upright,74,175937,55,267,22
+m/american_pie,American Pie,R,Comedy,1999-07-09,2015-01-01,95,Universal Pictures,Fresh,61,129,Upright,61,33781574,29,79,50
+m/baby_driver,Baby Driver,R,"Action & Adventure, Drama",2017-06-28,2017-07-10,113,Sony Pictures,Certified-Fresh,92,384,Upright,86,63169,52,355,29
+m/back_to_the_future,Back to the Future,PG,"Action & Adventure, Comedy, Science Fiction & Fantasy",1985-07-03,2013-08-08,116,Universal Pictures,Certified-Fresh,96,84,Upright,94,1095020,23,81,3
+m/1062483-bad_boys,Bad Boys,R,Action & Adventure,1995-05-19,2014-02-12,118,Sony Pictures Home Entertainment,Rotten,42,64,Upright,78,660862,17,27,37
+m/batman_the_dark_knight_returns_part_1_2012,"Batman: The Dark Knight Returns, Part 1",PG-13,"Action & Adventure, Animation",2012-01-01,2013-08-09,76,WARNER BROTHERS PICTURES,Fresh,100,5,Upright,93,8549,0,5,0
+m/beauty_and_the_beast_1991,Beauty and the Beast,G,"Animation, Drama, Kids & Family, Musical & Performing Arts, Science Fiction & Fantasy, Romance",1991-11-22,2016-09-06,84,Buena Vista,Certified-Fresh,94,117,Upright,92,760077,32,110,7
+m/beauty_and_the_beast_2017,Beauty and the Beast,PG,"Drama, Musical & Performing Arts, Science Fiction & Fantasy, Romance",2017-03-17,2017-06-06,129,Walt Disney Pictures,Fresh,71,374,Upright,80,86456,57,266,109
+m/bedknobs_and_broomsticks,Bedknobs and Broomsticks,G,"Action & Adventure, Comedy, Kids & Family, Musical & Performing Arts, Science Fiction & Fantasy",1971-11-11,2016-05-06,117,Buena Vista Pictures,Fresh,66,35,Upright,74,202926,7,23,12
+m/bend_it_like_beckham,Bend It Like Beckham,PG-13,"Comedy, Drama",2003-08-01,2015-11-25,112,Fox Searchlight Pictures,Certified-Fresh,85,155,Upright,73,469777,36,132,23
+m/big_hero_6,Big Hero 6,PG,"Animation, Kids & Family",2014-11-07,2015-11-22,102,Walt Disney Pictures,Certified-Fresh,89,225,Upright,91,129475,49,201,24
+m/bill_and_teds_excellent_adventure,Bill and Ted's Excellent Adventure,PG,"Action & Adventure, Comedy, Science Fiction & Fantasy",1989-02-17,2016-09-28,90,Orion Pictures Corporation,Certified-Fresh,81,52,Upright,75,376335,6,42,10
+m/bird_box,Bird Box,R,"Drama, Mystery & Suspense, Science Fiction & Fantasy",2018-12-13,2018-12-21,124,Netflix,Fresh,63,160,Spilled,57,7325,28,101,59
+m/blade_runner_2049,Blade Runner 2049,R,"Action & Adventure, Drama, Science Fiction & Fantasy",2017-10-06,2017-12-26,164,Warner Bros. Pictures,Certified-Fresh,88,435,Upright,81,60156,54,381,54
+m/breakfast_at_tiffanys,Breakfast at Tiffany's,NR,"Classics, Comedy, Drama, Romance",1961-10-05,2013-08-01,115,Paramount Pictures,Certified-Fresh,88,52,Upright,91,242717,9,46,6
+m/bumblebee,Bumblebee,PG-13,"Action & Adventure, Science Fiction & Fantasy",2018-12-21,2019-03-19,114,Paramount Pictures,Certified-Fresh,91,244,Upright,74,9929,35,221,23
+m/camp_rock,Camp Rock,G,"Comedy, Kids & Family, Musical & Performing Arts, Television, Romance",2008-06-20,2016-12-05,96,Walt Disney Home Entertainment,Rotten,45,20,Upright,75,93084,12,9,11
+m/camp-rock-2,Camp Rock 2: The Final Jam,NR,"Kids & Family, Musical & Performing Arts, Television",,2016-05-12,90,Sudden Motion Productions,Fresh,63,8,Spilled,55,22129,2,5,3
+m/captain_america_civil_war,Captain America: Civil War,PG-13,"Action & Adventure, Science Fiction & Fantasy",2016-05-06,2016-09-02,146,Walt Disney Pictures,Certified-Fresh,91,414,Upright,89,180162,63,375,40
+m/captain_america_the_first_avenger,Captain America: The First Avenger,PG-13,"Action & Adventure, Mystery & Suspense",2011-07-22,2015-11-23,124,Paramount Pictures,Certified-Fresh,80,268,Upright,74,189497,54,214,54
+m/captain_america_the_winter_soldier_2014,Captain America: The Winter Soldier,PG-13,"Action & Adventure, Science Fiction & Fantasy",2014-04-04,2015-11-22,135,Walt Disney Pictures,Certified-Fresh,90,301,Upright,92,282336,54,272,30
+m/captain_marvel,Captain Marvel,PG-13,"Action & Adventure, Science Fiction & Fantasy",2019-03-08,2019-05-28,124,Marvel Studios,Certified-Fresh,79,523,Spilled,47,97220,53,411,112
+m/1003707-casablanca,Casablanca,PG,"Classics, Drama, Romance",1942-11-26,2008-08-15,102,Warner Bros. Pictures,Certified-Fresh,99,92,Upright,95,357518,23,91,1
+m/casino_royale,Casino Royale,PG-13,"Action & Adventure, Mystery & Suspense",2006-11-17,2016-11-30,144,Sony,Certified-Fresh,95,257,Upright,89,703669,57,243,14
+m/catch_22,Catch-22,R,"Classics, Comedy, Drama",1970-06-24,2013-08-01,121,Paramount Home Video,Fresh,79,29,Upright,76,10554,4,23,6
+m/charlies_angels,Charlie's Angels,PG-13,"Action & Adventure, Comedy",2000-11-03,2012-04-16,98,Columbia Pictures,Fresh,68,146,Spilled,45,729182,37,100,46
+m/charlies_angels_2019,Charlie's Angels,PG-13,"Action & Adventure, Comedy",2019-11-14,2019-10-25,118,Sony Pictures,Rotten,52,227,,78,2620,34,119,108
+m/cheaper_by_the_dozen,Cheaper by the Dozen,PG,"Comedy, Kids & Family",2003-12-25,2015-11-25,98,20th Century Fox,Rotten,24,119,Spilled,56,723858,33,29,90
+m/chicken_little,Chicken Little,G,"Action & Adventure, Animation, Comedy, Kids & Family",2005-11-04,2015-11-23,81,Buena Vista Pictures,Rotten,37,164,Spilled,47,470707,41,60,104
+m/citizen_kane,Citizen Kane,PG,"Classics, Drama, Mystery & Suspense",1941-05-01,2016-06-28,119,RKO Radio Pictures,Certified-Fresh,100,93,Upright,90,159199,23,93,0
+m/1196077-cloudy_with_a_chance_of_meatballs,Cloudy With a Chance of Meatballs,PG,"Animation, Comedy, Kids & Family",2009-09-18,2012-04-16,90,Sony Pictures,Certified-Fresh,86,143,Upright,72,488105,38,123,20
+m/creed_2015,Creed,PG-13,Drama,2015-11-25,2016-08-21,133,Warner Bros.,Certified-Fresh,95,306,Upright,89,76068,55,291,15
+m/daddys_home_2014,Daddy's Home,PG-13,Comedy,2015-12-25,2016-09-13,96,Paramount Pictures,Rotten,31,121,Spilled,49,43754,31,37,84
+m/daddys_home_2,Daddy's Home 2,PG-13,Comedy,2017-11-10,2018-02-06,98,Paramount Pictures,Rotten,21,129,Spilled,50,15084,26,27,102
+m/dead_poets_society,Dead Poets Society,PG,Drama,1989-06-02,2016-08-09,128,Buena Vista Pictures,Certified-Fresh,84,57,Upright,92,307114,10,48,9
+m/deadpool,Deadpool,R,"Action & Adventure, Comedy, Science Fiction & Fantasy",2016-02-12,2016-04-21,108,20th Century Fox,Certified-Fresh,85,342,Upright,90,187569,51,290,52
+m/1005521-death_of_a_salesman,Death of a Salesman,PG,"Drama, Television",1985-09-15,2016-11-15,135,Anchor Bay Entertainment,Fresh,100,8,Upright,75,4590,0,8,0
+m/deepwater_horizon,Deepwater Horizon,PG-13,"Action & Adventure, Drama",2016-09-30,2017-03-22,107,Lionsgate,Certified-Fresh,83,260,Upright,82,46134,55,216,45
+m/diary_of_a_wimpy_kid,Diary of a Wimpy Kid,PG,"Comedy, Kids & Family",2010-03-19,2015-11-25,92,20th Century Fox,Rotten,54,106,Spilled,49,103498,35,57,49
+m/die_hard,Die Hard,R,"Action & Adventure, Mystery & Suspense",1988-07-15,2015-11-25,131,20th Century Fox,Certified-Fresh,94,77,Upright,94,573812,17,72,5
+m/die_hard_2_1990,Die Hard 2,R,"Action & Adventure, Mystery & Suspense",1990-07-02,2015-11-25,124,20th Century Fox,Fresh,69,64,Upright,70,414887,17,44,20
+m/dirty_dancing,Dirty Dancing,PG-13,"Drama, Musical & Performing Arts, Romance",1987-08-21,2015-12-17,100,Vestron Pictures,Fresh,68,69,Upright,90,1055330,15,47,22
+m/downton_abbey,Downton Abbey,PG,Drama,2019-09-20,2019-09-20,122,Focus Features,Certified-Fresh,84,249,,94,20271,42,209,40
+m/the_lorax_2012,Dr Seuss' The Lorax,PG,"Animation, Kids & Family",2012-03-02,2015-11-10,86,Universal Pictures,Rotten,54,157,Upright,63,156623,37,84,73
+m/dr_dolittle,Dr. Dolittle,PG-13,"Comedy, Kids & Family",1998-06-26,2015-11-25,85,20th Century Fox,Rotten,42,52,Spilled,35,873786,10,22,30
+m/1006235-dracula,Dracula,R,"Horror, Mystery & Suspense",1973-02-08,2016-07-23,97,MPI Home Video,Fresh,60,5,Spilled,43,1284,0,3,2
+m/easy-a,Easy A,PG-13,"Comedy, Romance",2010-09-17,2012-04-16,93,Sony Pictures/Screen Gems,Certified-Fresh,85,190,Upright,77,129018,41,162,28
+m/edge_of_seventeen,Edge of Seventeen,R,"Comedy, Drama",1999-04-30,2016-08-10,99,Strand Releasing,Fresh,78,23,Upright,73,3827,9,18,5
+m/el_dorado,El Dorado,PG,"Action & Adventure, Classics, Western",1967-06-07,2013-08-01,126,Paramount Pictures,Fresh,100,22,Upright,87,12694,6,22,0
+m/elf,Elf,PG,"Comedy, Kids & Family, Special Interest",2003-11-07,2015-12-11,97,New Line Cinema,Certified-Fresh,84,194,Upright,79,909193,47,163,31
+m/ella_enchanted,Ella Enchanted,PG,"Comedy, Kids & Family, Science Fiction & Fantasy, Romance",2004-04-09,2015-12-17,101,Miramax Films,Rotten,50,115,Spilled,57,340612,32,58,57
+m/1007003-fahrenheit_451,Fahrenheit 451,NR,"Classics, Science Fiction & Fantasy",1966-11-02,2014-10-01,112,Universal Pictures,Fresh,81,36,Upright,72,25738,5,29,7
+m/fantastic_four,Fantastic Four,PG-13,"Action & Adventure, Science Fiction & Fantasy",2005-07-08,2016-01-26,106,20th Century Fox,Rotten,27,214,Spilled,45,759204,41,58,156
+m/1197696-fantastic_mr_fox,Fantastic Mr. Fox,PG,"Action & Adventure, Animation, Comedy, Kids & Family",2009-11-25,2015-11-25,88,20th Century Fox,Certified-Fresh,93,240,Upright,85,152657,53,222,18
+m/fast_and_furious,Fast & Furious,PG-13,"Action & Adventure, Mystery & Suspense",2009-04-03,2015-01-01,107,Universal Pictures,Rotten,29,175,Upright,67,491541,41,50,125
+m/fat_city,Fat City,PG,"Classics, Drama",1972-07-26,2012-04-16,96,Sony Pictures Entertainment,Fresh,100,24,Upright,85,2332,10,24,0
+m/finding_dory,Finding Dory,PG,Animation,2016-06-17,2016-10-25,103,Walt Disney Pictures/PIXAR,Certified-Fresh,94,329,Upright,84,181985,62,310,20
+m/finding_nemo,Finding Nemo,G,"Animation, Comedy, Kids & Family",2003-05-30,2015-11-22,100,Walt Disney Pictures,Certified-Fresh,99,266,Upright,86,33356856,61,264,2
+m/for_all_mankind,For All Mankind,NR,"Documentary, Special Interest",1989-01-01,2016-08-10,90,Criterion Collection,Fresh,94,17,Upright,91,1977,3,16,1
+m/forgetting_sarah_marshall,Forgetting Sarah Marshall,R,"Comedy, Romance",2008-03-10,2012-06-15,112,Universal Pictures,Certified-Fresh,83,186,Upright,76,641484,45,155,31
+m/frankenstein_2015,Frankenstein,R,"Horror, Mystery & Suspense",,2016-02-23,90,Eclectic Pictures,Fresh,100,10,Spilled,35,181,1,10,0
+m/freaky_friday,Freaky Friday,PG,"Comedy, Drama, Kids & Family",2003-08-06,2016-05-27,96,Buena Vista Pictures,Certified-Fresh,88,155,Spilled,57,932381,41,136,19
+m/friends_with_benefits,Friends With Benefits,R,Comedy,2011-07-22,2014-07-01,109,Sony/Screen Gems,Fresh,69,169,Upright,65,80824,51,116,53
+m/frozen_2013,Frozen,PG,"Action & Adventure, Animation, Comedy, Kids & Family",2013-11-27,2015-11-15,102,Walt Disney Pictures,Certified-Fresh,90,245,Upright,85,306743,55,220,25
+m/gi_jane,G.I. Jane,R,"Action & Adventure, Drama",1997-08-22,2016-08-10,124,Hollywood Pictures,Rotten,51,35,Spilled,53,159930,7,18,17
+m/garfield,Garfield - The Movie,PG,"Action & Adventure, Comedy, Kids & Family",2004-06-11,2015-11-25,80,20th Century Fox,Rotten,14,138,Spilled,37,460786,36,20,118
+m/good_will_hunting,Good Will Hunting,R,Drama,1997-12-05,2016-04-14,126,Miramax Films,Certified-Fresh,97,79,Upright,94,364798,21,77,2
+m/1032176-goodfellas,GoodFellas,R,Drama,1990-09-19,2008-08-15,146,Warner Bros.,Certified-Fresh,96,100,Upright,97,429632,28,96,4
+m/grease,Grease,PG,"Comedy, Musical & Performing Arts, Romance",1978-06-01,2014-06-06,110,Paramount Pictures,Certified-Fresh,75,73,Upright,87,1161351,23,55,18
+m/green_lantern,Green Lantern,PG-13,"Action & Adventure, Science Fiction & Fantasy",2011-06-17,2013-11-15,114,Warner Bros. Pictures,Rotten,26,245,Spilled,45,149310,51,64,181
+m/groundhog_day,Groundhog Day,PG,"Comedy, Science Fiction & Fantasy, Special Interest, Romance",1993-02-12,2012-04-16,96,Columbia Pictures,Certified-Fresh,96,83,Upright,88,416690,19,80,3
+m/grown_ups,Grown Ups,PG-13,Comedy,2010-06-25,2012-04-16,102,Sony Pictures,Rotten,11,168,Upright,62,270906,41,18,150
+m/guys_and_dolls,Guys and Dolls,NR,"Classics, Comedy, Drama, Musical & Performing Arts",1955-01-01,2012-10-23,150,MGM,Fresh,91,32,Upright,83,30848,9,29,3
+m/hannah_montana_the_movie,Hannah Montana: The Movie,G,"Comedy, Kids & Family",2009-04-10,2016-06-10,92,Walt Disney Pictures,Rotten,43,134,Upright,67,379891,42,58,76
+m/harry_potter_and_the_chamber_of_secrets,Harry Potter and the Chamber of Secrets,PG,"Kids & Family, Science Fiction & Fantasy",2002-11-15,2008-01-15,161,Warner Bros. Pictures,Certified-Fresh,82,239,Upright,80,1151220,54,197,42
+m/harry_potter_and_the_deathly_hallows_part_1,Harry Potter and the Deathly Hallows - Part 1,PG-13,"Action & Adventure, Drama, Kids & Family, Mystery & Suspense, Science Fiction & Fantasy",2010-11-19,2014-07-24,146,Warner Bros. Pictures,Certified-Fresh,77,286,Upright,85,351867,59,220,66
+m/harry_potter_and_the_deathly_hallows_part_2_2011,Harry Potter and the Deathly Hallows - Part 2,PG-13,"Action & Adventure, Drama, Kids & Family, Mystery & Suspense, Science Fiction & Fantasy",2011-07-15,2014-07-24,131,Warner Bros. Pictures,Certified-Fresh,96,330,Upright,89,391922,63,317,13
+m/harry_potter_and_the_goblet_of_fire,Harry Potter and the Goblet of Fire,PG-13,"Action & Adventure, Kids & Family, Science Fiction & Fantasy",2005-11-18,2008-01-01,157,Warner Bros. Pictures,Certified-Fresh,88,255,Upright,74,34153607,53,224,31
+m/harry_potter_and_the_half_blood_prince,Harry Potter and the Half-Blood Prince,PG,"Action & Adventure, Drama, Kids & Family, Mystery & Suspense, Science Fiction & Fantasy",2009-07-15,2011-06-01,153,Warner Bros. Pictures,Certified-Fresh,84,279,Upright,78,1559392,63,233,46
+m/harry_potter_and_the_order_of_the_phoenix,Harry Potter and the Order of the Phoenix,PG-13,"Action & Adventure, Drama, Kids & Family, Science Fiction & Fantasy",2007-07-11,2009-12-15,138,Warner Bros. Pictures,Certified-Fresh,78,255,Upright,81,2333513,55,198,57
+m/harry_potter_and_the_prisoner_of_azkaban,Harry Potter and the Prisoner of Azkaban,PG,"Kids & Family, Science Fiction & Fantasy",2004-06-04,2013-03-01,141,Warner Bros. Pictures,Certified-Fresh,90,259,Upright,86,1168519,56,234,25
+m/harry_potter_and_the_sorcerers_stone,Harry Potter and the Sorcerer's Stone,PG,"Action & Adventure, Kids & Family, Science Fiction & Fantasy",2001-11-16,2012-12-16,152,Warner Bros. Pictures,Certified-Fresh,81,201,Upright,82,1158077,47,163,38
+m/hell_or_high_water,Hell or High Water,R,"Drama, Mystery & Suspense",2016-08-12,2016-11-08,97,Film 44,Certified-Fresh,97,280,Upright,88,40088,54,272,8
+m/high_school_musical,High School Musical,G,"Comedy, Drama, Musical & Performing Arts",2006-01-20,2016-12-05,96,Walt Disney Pictures,Fresh,63,19,Upright,74,470990,3,12,7
+m/high_school_musical_2,High School Musical 2,G,"Comedy, Kids & Family, Musical & Performing Arts",2007-08-17,2016-05-18,90,Walt Disney Home Entertainment,Fresh,82,22,Upright,72,303472,11,18,4
+m/1194524-high_school_musical_3_senior_year,High School Musical 3: Senior Year,G,Musical & Performing Arts,2008-10-24,2016-05-05,112,Walt Disney Pictures,Fresh,63,131,Upright,72,354081,39,83,48
+m/home_alone,Home Alone,PG,"Comedy, Kids & Family",1990-11-16,2015-11-25,102,Twentieth Century Fox,Fresh,65,54,Upright,80,1026747,14,35,19
+m/home_alone_2_lost_in_new_york,Home Alone 2: Lost in New York,PG,"Comedy, Kids & Family",1992-11-15,2015-11-25,120,20th Century Fox,Rotten,33,54,Upright,61,909562,14,18,36
+m/home_alone_3,Home Alone 3,PG,"Comedy, Kids & Family",1997-12-12,2015-12-03,102,20th Century Fox,Rotten,29,24,Spilled,27,448896,7,7,17
+m/honey_i_shrunk_the_kids,"Honey, I Shrunk the Kids",PG,"Action & Adventure, Comedy, Kids & Family, Science Fiction & Fantasy",1989-06-23,2016-05-27,90,Disney,Fresh,76,34,Spilled,54,696434,5,26,8
+m/hotel_for_dogs,Hotel for Dogs,PG,"Action & Adventure, Comedy, Kids & Family",2009-01-16,2013-08-01,100,Dreamworks Pictures,Rotten,46,122,Spilled,54,165616,35,56,66
+m/how_to_lose_a_guy_in_10_days,How to Lose a Guy in 10 Days,PG-13,"Comedy, Drama, Romance",2003-02-07,2013-08-01,116,Paramount Pictures,Rotten,42,150,Upright,77,802295,36,63,87
+m/ice_age,Ice Age,PG,"Animation, Comedy, Kids & Family",2002-03-15,2015-12-15,81,20th Century Fox,Certified-Fresh,77,167,Upright,82,1134851,38,129,38
+m/1071806-independence_day,Independence Day,PG-13,"Action & Adventure, Mystery & Suspense, Science Fiction & Fantasy",1996-07-02,2012-09-18,145,20th Century Fox,Fresh,67,75,Upright,75,977564,23,50,25
+m/inferno_2016,Inferno,PG-13,"Action & Adventure, Drama, Mystery & Suspense",2016-10-28,2017-01-24,116,Sony Pictures,Rotten,23,250,Spilled,36,28773,50,58,192
+m/inside_out_2015,Inside Out,PG,"Animation, Kids & Family",2015-06-19,2015-11-03,95,Disney/Pixar,Certified-Fresh,98,370,Upright,89,136789,61,364,7
+m/interstellar_2014,Interstellar,PG-13,"Action & Adventure, Science Fiction & Fantasy",2014-11-07,2016-05-24,165,Paramount Pictures,Certified-Fresh,72,364,Upright,86,175957,62,263,101
+m/it_2017,It,R,"Drama, Horror, Mystery & Suspense",2017-09-08,2017-12-19,135,Warner Bros. Pictures,Certified-Fresh,85,377,Upright,84,67307,53,323,55
+m/jaws,Jaws,PG,"Action & Adventure, Drama, Mystery & Suspense",1975-06-01,2015-07-22,124,Universal Pictures,Certified-Fresh,98,88,Upright,90,944601,21,86,2
+m/john_wick,John Wick,R,Action & Adventure,2014-10-24,2016-06-07,101,LionsGate Entertainment,Certified-Fresh,87,215,Upright,81,83615,44,186,29
+m/jupiter_ascending_2014,Jupiter Ascending,PG-13,"Action & Adventure, Science Fiction & Fantasy",2015-02-06,2016-06-28,127,Warner Bros. Pictures,Rotten,27,269,Spilled,38,95323,52,73,196
+m/jurassic_park,Jurassic Park,PG-13,"Action & Adventure, Mystery & Suspense, Science Fiction & Fantasy",1993-06-11,2015-05-18,126,Universal Pictures,Certified-Fresh,91,128,Upright,91,1071352,34,117,11
+m/jurassic_park_iii,Jurassic Park III,PG-13,"Action & Adventure, Mystery & Suspense, Science Fiction & Fantasy",2001-07-18,2015-01-02,91,Universal Pictures,Rotten,49,186,Spilled,36,526869,42,91,95
+m/jurassic_world,Jurassic World,PG-13,"Action & Adventure, Mystery & Suspense, Science Fiction & Fantasy",2015-06-12,2016-09-06,124,Universal Pictures,Fresh,70,351,Upright,78,225795,55,247,104
+m/jurassic_world_fallen_kingdom,Jurassic World: Fallen Kingdom,PG-13,"Action & Adventure, Drama, Science Fiction & Fantasy",2018-06-22,2018-08-31,128,Universal Pictures,Rotten,47,422,Spilled,48,29990,59,199,223
+m/just_go_with_it_2010,Just Go with It,PG-13,"Comedy, Romance",2011-02-11,2012-09-04,115,Sony Pictures,Rotten,19,139,Spilled,59,88595,37,27,112
+m/justice_league_2017,Justice League,PG-13,"Action & Adventure, Drama, Science Fiction & Fantasy",2017-11-17,2018-02-13,119,Warner Bros. Pictures,Rotten,40,395,Upright,71,127743,53,158,237
+m/katy_perry_part_of_me,Katy Perry: Part of Me,PG,"Documentary, Musical & Performing Arts",2012-07-05,2014-06-18,94,Paramount Pictures,Certified-Fresh,76,90,Upright,72,47135,32,68,22
+m/keeping_up_with_the_joneses,Keeping Up With The Joneses,PG-13,Comedy,2016-10-21,2017-01-10,100,20th Century Fox,Rotten,20,122,Spilled,37,14137,32,24,98
+m/kindergarten_cop,Kindergarten Cop,PG-13,"Action & Adventure, Comedy, Cult Movies, Mystery & Suspense",1990-12-21,2012-06-15,111,MCA Universal Home Video,Rotten,51,37,Spilled,52,328715,8,19,18
+m/kingsman_the_golden_circle,Kingsman: The Golden Circle,R,"Action & Adventure, Comedy",2017-09-22,2017-11-28,141,20th Century Fox,Rotten,51,304,Upright,64,45626,46,156,148
+m/kingsman_the_secret_service,Kingsman: The Secret Service,R,Mystery & Suspense,2015-02-13,2015-12-01,129,20th Century Fox,Certified-Fresh,74,258,Upright,84,125533,53,192,66
+m/knives_out,Knives Out,PG-13,"Drama, Mystery & Suspense",2019-11-27,2020-06-12,130,Lionsgate,Certified-Fresh,97,454,,92,33834,46,441,14
+m/kung_fu_panda,Kung Fu Panda,PG,"Action & Adventure, Animation, Kids & Family",2008-06-06,2015-11-25,91,Paramount Pictures,Certified-Fresh,87,188,Upright,83,585319,44,164,24
+m/lady_and_the_tramp,Lady and the Tramp,G,"Animation, Drama, Kids & Family",1955-06-22,2018-02-20,75,Buena Vista Pictures,Certified-Fresh,93,41,Upright,80,861244,5,38,3
+m/lara_croft_tomb_raider,Lara Croft - Tomb Raider,PG-13,"Action & Adventure, Science Fiction & Fantasy",2001-06-15,2013-08-01,100,Paramount Pictures,Rotten,20,161,Spilled,47,556247,40,33,128
+m/last_man_standing,Last Man Standing,R,"Action & Adventure, Drama, Mystery & Suspense",1996-09-20,2013-06-06,100,New Line Cinema,Rotten,37,30,Spilled,51,50085,6,11,19
+m/legally_blonde,Legally Blonde,PG-13,Comedy,2001-07-13,2016-03-29,96,MGM,Fresh,70,147,Upright,72,972305,36,103,44
+m/lilo_and_stitch,Lilo & Stitch,PG,"Action & Adventure, Animation, Comedy",2002-06-21,2015-11-23,85,Buena Vista Distribution Compa,Certified-Fresh,86,148,Upright,77,467110,35,127,21
+m/little_women_2018,Little Women,PG-13,Drama,2018-09-28,2018-12-18,112,Pinnacle Peak,Rotten,30,27,Upright,70,235,8,8,19
+m/lord_of_the_flies,Lord of the Flies,R,"Action & Adventure, Drama",1989-01-01,2017-05-04,90,Nelson Entertainment,Fresh,60,20,Spilled,52,54304,1,12,8
+m/love_rosie,"Love, Rosie",R,"Comedy, Romance",2015-02-06,2016-03-01,102,Film Arcade,Rotten,32,56,Upright,63,9447,19,18,38
+m/love_simon,"Love, Simon",PG-13,Drama,2018-03-16,2018-04-25,110,20th Century Fox,Certified-Fresh,91,229,Upright,88,7658,42,209,20
+m/mad_max,Mad Max,R,"Action & Adventure, Cult Movies, Science Fiction & Fantasy",1979-04-12,2016-08-24,93,American International Pictures,Certified-Fresh,90,62,Upright,70,142135,7,56,6
+m/madagascar,Madagascar,PG,"Animation, Comedy, Kids & Family",2005-05-27,2015-11-25,86,Dreamworks,Rotten,54,191,Upright,70,237,44,104,87
+m/maleficent_2014,Maleficent,PG,Science Fiction & Fantasy,2014-05-30,2015-11-22,98,Walt Disney Pictures,Rotten,54,270,Upright,70,176344,55,145,125
+m/mamma_mia,Mamma Mia!,PG-13,"Comedy, Musical & Performing Arts, Romance",2008-06-30,2014-01-02,109,Universal Pictures,Rotten,55,183,Upright,66,438341,44,100,83
+m/mamma_mia_here_we_go_again,Mamma Mia! Here We Go Again,PG-13,"Comedy, Musical & Performing Arts",2018-07-20,2018-10-09,114,Universal Pictures,Certified-Fresh,79,274,Upright,66,5261,47,216,58
+m/mary_poppins,Mary Poppins,G,"Classics, Comedy, Kids & Family, Musical & Performing Arts, Science Fiction & Fantasy",1964-08-26,2015-11-22,140,Walt Disney Productions,Certified-Fresh,100,51,Upright,86,682486,9,51,0
+m/1072107-matilda,Matilda,PG,"Comedy, Kids & Family, Special Interest",1996-08-02,2012-04-16,93,Sony Pictures Home Entertainment,Fresh,90,21,Upright,73,384331,5,19,2
+m/maze_runner_the_death_cure,Maze Runner: The Death Cure,PG-13,"Action & Adventure, Drama, Science Fiction & Fantasy",2018-01-26,2018-04-06,142,20th Century Fox,Rotten,43,169,Spilled,59,17118,36,72,97
+m/maze_runner_the_scorch_trials,Maze Runner: The Scorch Trials,PG-13,Action & Adventure,2015-09-18,2015-12-03,131,20th Century Fox,Rotten,46,149,Spilled,54,62250,30,69,80
+m/me_before_you,Me Before You,PG-13,Drama,2016-06-03,2016-08-16,110,Warner Bros. Pictures,Rotten,54,178,Upright,73,30695,43,97,81
+m/mean_girls,Mean Girls,PG-13,Comedy,2004-04-30,2013-08-01,97,Paramount Pictures,Certified-Fresh,84,189,Upright,66,32167706,45,159,30
+m/meet_the_fockers,Meet the Fockers,PG-13,Comedy,2004-12-22,2016-08-10,115,Universal Pictures,Rotten,39,162,Spilled,58,33181885,41,63,99
+m/meet_the_parents,Meet the Parents,PG-13,Comedy,2000-10-06,2016-06-07,108,Universal Pictures,Certified-Fresh,84,148,Upright,79,1056553,39,124,24
+m/men_in_black,Men in Black,PG-13,"Action & Adventure, Comedy, Science Fiction & Fantasy",1997-07-02,2012-04-16,98,Columbia TriStar International,Certified-Fresh,92,90,Upright,79,1049370,27,83,7
+m/men_in_black_ii,Men in Black II,PG-13,"Comedy, Science Fiction & Fantasy",2002-09-06,2013-04-26,88,Columbia Pictures,Rotten,39,198,Spilled,45,926060,39,77,121
+m/men_in_black_iii,Men in Black III,PG-13,"Action & Adventure, Comedy, Science Fiction & Fantasy",2012-05-25,2014-09-07,104,Sony Pictures,Fresh,68,250,Upright,70,757664,45,170,80
+m/men_in_black_international,Men in Black International,PG-13,"Action & Adventure, Comedy, Science Fiction & Fantasy",2019-06-14,2019-08-08,115,Columbia Pictures,Rotten,23,314,,66,11493,43,71,244
+m/miracle_on_34th_street_1994,Miracle on 34th Street,PG,"Drama, Kids & Family, Science Fiction & Fantasy",1994-11-18,2015-11-25,114,Twentieth Century Fox,Fresh,60,35,Upright,62,55580,10,21,14
+m/miss_congeniality,Miss Congeniality,PG-13,"Action & Adventure, Comedy",2000-12-22,2011-05-01,105,Warner Bros. Pictures,Rotten,41,116,Upright,69,975545,31,48,68
+m/mission_impossible,Mission: Impossible,PG-13,"Action & Adventure, Mystery & Suspense",1996-05-22,2013-08-01,110,Paramount Pictures,Fresh,64,58,Upright,71,867351,21,37,21
+m/moana_2016,Moana,PG,"Action & Adventure, Animation, Kids & Family",2016-11-23,2017-02-21,113,Walt Disney Pictures,Certified-Fresh,95,279,Upright,89,69449,51,265,14
+m/mr_and_mrs_smith,Mr. & Mrs. Smith,PG-13,"Action & Adventure, Comedy, Mystery & Suspense",2005-06-07,2015-11-19,120,20th Century Fox,Fresh,60,214,Spilled,58,33461707,48,128,86
+m/mr_peabody_and_sherman,Mr. Peabody & Sherman,PG,"Action & Adventure, Animation, Comedy, Kids & Family",2014-03-07,2015-11-25,91,20th Century Fox,Certified-Fresh,81,137,Upright,73,73286,29,111,26
+m/mrs_doubtfire,Mrs. Doubtfire,PG-13,"Comedy, Drama, Kids & Family",1993-11-24,2014-11-21,125,20th Century Fox,Fresh,71,52,Upright,77,1029342,10,37,15
+m/murder_on_the_orient_express_2017,Murder On The Orient Express,PG-13,"Drama, Mystery & Suspense",2017-11-10,2018-02-17,114,20th Century Fox,Fresh,61,291,Spilled,53,24985,48,177,114
+m/murder_on_the_orient_express,Murder on the Orient Express,PG,Mystery & Suspense,1974-11-22,2017-10-20,127,Paramount Home Video,Fresh,90,39,Upright,79,20858,6,35,4
+m/nanny_mcphee,Nanny McPhee,PG,"Comedy, Kids & Family",2006-01-27,2014-12-31,99,Universal Pictures,Certified-Fresh,73,135,Upright,64,495173,34,99,36
+m/national_treasure,National Treasure,PG,Action & Adventure,2004-11-19,2016-11-30,130,Buena Vista,Rotten,46,179,Upright,76,924124,43,82,97
+m/notting_hill,Notting Hill,PG-13,"Comedy, Romance",1999-05-28,2014-02-12,123,Universal Pictures,Certified-Fresh,83,100,Upright,79,508458,30,83,17
+m/oceans_11,Ocean's 11,PG-13,"Classics, Comedy, Drama",1960-08-10,2008-08-15,127,Warner Bros. Pictures,Rotten,48,31,Upright,81,147205,8,15,16
+m/oceans_8,Ocean's 8,PG-13,"Action & Adventure, Comedy",2018-06-08,2018-08-21,110,Warner Bros. Pictures,Fresh,69,357,Spilled,45,10315,57,246,111
+m/oceans_eleven,Ocean's Eleven,PG-13,"Action & Adventure, Comedy, Drama",2001-12-07,2011-06-28,116,Warner Bros. Pictures,Certified-Fresh,82,177,Upright,80,32601771,37,146,31
+m/oceans_thirteen,Ocean's Thirteen,PG-13,"Action & Adventure, Comedy, Drama, Mystery & Suspense",2007-06-08,2009-08-02,122,Warner Bros. Pictures,Fresh,70,199,Upright,75,1532643,54,139,60
+m/oceans_twelve,Ocean's Twelve,PG-13,"Action & Adventure, Comedy, Drama",2004-12-10,2008-08-15,125,Warner Bros. Pictures,Rotten,55,185,Upright,60,672964,42,101,84
+m/1083121-of_mice_and_men,Of Mice and Men,NR,"Classics, Drama",1939-12-30,2017-05-22,107,United Artists,Fresh,100,14,Upright,85,7138,1,14,0
+m/once_upon_a_time_in_hollywood,Once Upon a Time In Hollywood,R,"Comedy, Drama",2019-07-26,2019-08-27,159,Columbia Pictures,Certified-Fresh,85,554,,70,26410,61,474,81
+m/overboard_2018,Overboard,PG-13,"Comedy, Romance",2018-05-04,2018-07-23,112,Pantelion Films,Rotten,24,89,Spilled,54,2251,28,21,68
+m/pacific_rim_2013,Pacific Rim,PG-13,"Action & Adventure, Horror, Science Fiction & Fantasy",2013-07-12,2015-12-08,131,Warner Bros. Pictures,Fresh,72,293,Upright,77,194008,56,211,82
+m/pacific_rim_uprising,Pacific Rim Uprising,PG-13,"Action & Adventure, Drama, Science Fiction & Fantasy",2018-03-23,2018-06-05,111,Universal Pictures,Rotten,43,257,Spilled,38,32444,43,111,146
+m/paddington_2014,Paddington,PG,"Comedy, Kids & Family",2015-01-16,2016-11-30,95,The Weinstein Company,Certified-Fresh,98,161,Upright,80,50214,47,157,4
+m/paddington_2,Paddington 2,PG,"Animation, Comedy, Kids & Family",2018-01-12,2018-03-06,103,Warner Bros. Pictures,Certified-Fresh,100,242,Upright,88,8154,41,242,0
+m/paper_towns,Paper Towns,PG-13,Drama,2015-07-24,2015-10-09,109,20th Century Fox,Rotten,58,139,Spilled,47,33022,35,80,59
+m/paul_blart_mall_cop,Paul Blart: Mall Cop,PG,Comedy,2009-01-16,2012-04-16,91,Sony Pictures/Columbia Pictures,Rotten,34,116,Spilled,43,393200,33,39,77
+m/paul_blart_mall_cop_2,Paul Blart: Mall Cop 2,PG,"Comedy, Kids & Family",2015-04-17,2016-11-30,94,Sony Pictures,Rotten,5,61,Spilled,33,37520,17,3,58
+m/peter_rabbit_2018,Peter Rabbit,PG,"Action & Adventure, Animation, Comedy, Kids & Family",2018-02-09,2018-03-22,95,Columbia Pictures,Fresh,63,146,Spilled,56,3410,28,92,54
+m/1136501-pride_and_prejudice,Pride and Prejudice,PG,"Comedy, Romance",2003-12-05,2017-02-27,102,Excel Entertainment,Fresh,66,29,Spilled,56,14477,8,19,10
+m/pulp_fiction,Pulp Fiction,R,Drama,1994-09-23,2016-04-21,153,Miramax Films,Certified-Fresh,92,106,Upright,96,1127813,32,97,9
+m/ratatouille,Ratatouille,G,"Animation, Comedy, Kids & Family",2007-06-29,2015-11-23,111,Disney/Pixar,Certified-Fresh,96,250,Upright,87,1072394,54,239,11
+m/ready_player_one,Ready Player One,PG-13,"Action & Adventure, Science Fiction & Fantasy",2018-03-29,2018-04-05,140,Warner Bros. Pictures,Certified-Fresh,72,433,Upright,77,25236,56,310,123
+m/rio,Rio,G,"Action & Adventure, Animation, Comedy, Kids & Family",2011-04-15,2015-11-25,96,20th Century Fox,Fresh,72,149,Upright,71,90288,38,107,42
+m/rio_2,Rio 2,G,"Animation, Comedy, Kids & Family",2014-04-11,2016-03-03,101,20th Century Fox,Rotten,48,115,Spilled,58,105669,32,55,60
+m/rocketman_2019,Rocketman,R,Drama,2019-05-31,2019-08-06,121,Paramount Pictures,Certified-Fresh,89,377,,88,21651,46,335,42
+m/1017776-rocky,Rocky,PG,"Drama, Sports & Fitness",1976-11-21,2015-10-31,119,United Artists,Certified-Fresh,94,65,Upright,69,33403994,11,61,4
+m/rocky_ii,Rocky II,PG,"Action & Adventure, Drama",1979-06-15,2015-10-31,119,United Artists,Fresh,71,31,Upright,82,346329,6,22,9
+m/rocky_iii,Rocky III,PG,"Action & Adventure, Drama",1982-05-28,2015-10-31,99,MGM,Fresh,63,38,Upright,74,345523,8,24,14
+m/rocky_iv,Rocky IV,PG,Drama,1985-11-27,2015-08-09,91,Metro-Goldwyn-Mayer,Rotten,40,48,Upright,79,352586,11,19,29
+m/rocky_v,Rocky V,PG-13,"Action & Adventure, Drama",1990-11-16,2015-10-31,104,Twentieth Century Fox Home Entertainment,Rotten,29,35,Spilled,31,268209,8,10,25
+m/1017834-romeo_and_juliet,Romeo and Juliet,PG,"Drama, Romance",1968-10-08,2015-11-22,138,Paramount Home Video,Fresh,95,37,Upright,74,65196,5,35,2
+m/schindlers_list,Schindler's List,R,Drama,1993-12-15,2013-03-05,195,Universal Pictures,Certified-Fresh,97,100,Upright,97,411608,24,97,3
+m/school_of_rock,School of Rock,PG-13,Comedy,2003-10-03,2013-08-01,108,Paramount Pictures,Certified-Fresh,91,199,Upright,64,32784354,43,182,17
+m/1074316-scream,Scream,R,"Horror, Mystery & Suspense",1996-12-20,2016-04-21,111,Miramax Films,Certified-Fresh,78,74,Upright,79,478595,22,58,16
+m/set_it_up,Set It Up,NR,"Comedy, Romance",2018-06-15,2018-06-15,105,Netflix,Certified-Fresh,92,59,Upright,68,1302,14,54,5
+m/sex_and_the_city,Sex and the City,R,"Comedy, Romance",2008-05-30,2010-06-29,145,Warner Bros. Pictures,Rotten,50,181,Upright,77,463893,48,90,91
+m/shaun_the_sheep_movie,Shaun the Sheep Movie,PG,"Animation, Comedy",2015-08-05,2016-06-01,85,Lionsgate,Certified-Fresh,99,169,Upright,81,22690,38,168,1
+m/shes_the_man,She's the Man,PG-13,"Comedy, Romance",2006-03-17,2016-09-26,105,DreamWorks SKG,Rotten,43,113,Upright,79,607643,34,49,64
+m/shrek,Shrek,PG,"Animation, Comedy, Kids & Family",2001-05-18,2015-11-25,89,Dreamworks,Certified-Fresh,88,205,Upright,90,1378744,50,180,25
+m/skyfall,Skyfall,PG-13,"Action & Adventure, Mystery & Suspense",2012-11-09,2017-02-04,143,MGM,Certified-Fresh,92,377,Upright,86,374005,62,346,31
+m/someone_great,Someone Great,R,"Comedy, Romance",2019-04-19,2019-04-19,92,Netflix,Certified-Fresh,82,51,Upright,64,571,14,42,9
+m/spiderman,Spider-Man,PG-13,"Action & Adventure, Mystery & Suspense, Science Fiction & Fantasy",2002-05-03,2013-04-25,116,Columbia Pictures,Certified-Fresh,90,245,Upright,67,34297354,47,220,25
+m/spiderman_2,Spider-Man 2,PG-13,"Action & Adventure, Science Fiction & Fantasy",2004-06-30,2015-05-08,122,Sony Pictures,Certified-Fresh,93,274,Upright,82,1151886,52,256,18
+m/spiderman_3,Spider-Man 3,PG-13,"Action & Adventure, Mystery & Suspense, Science Fiction & Fantasy",2007-05-04,2012-04-16,133,Sony Pictures,Fresh,62,261,Spilled,51,2265043,58,163,98
+m/spider_man_far_from_home,Spider-Man: Far From Home,PG-13,"Action & Adventure, Science Fiction & Fantasy",2019-07-02,2019-08-27,129,Sony Pictures,Certified-Fresh,90,441,,95,69242,51,399,42
+m/spider_man_homecoming,Spider-Man: Homecoming,PG-13,"Action & Adventure, Drama, Science Fiction & Fantasy",2017-07-07,2017-07-10,133,Sony Pictures,Certified-Fresh,92,390,Upright,87,108167,53,359,31
+m/spider_man_into_the_spider_verse,Spider-Man: Into the Spider-Verse,PG,"Action & Adventure, Animation, Kids & Family, Science Fiction & Fantasy",2018-12-14,2019-03-07,117,Sony Pictures,Certified-Fresh,97,383,Upright,93,20151,44,373,10
+m/spy_kids,Spy Kids,PG,"Action & Adventure, Comedy, Kids & Family, Mystery & Suspense",2001-03-30,2017-03-02,88,Dimension Films,Certified-Fresh,93,128,Spilled,46,427435,30,119,9
+m/spy_kids_2_island_of_lost_dreams,Spy Kids 2: The Island of Lost Dreams,PG,"Action & Adventure, Kids & Family, Mystery & Suspense",2002-08-07,2016-05-23,99,Dimension Films,Certified-Fresh,75,136,Spilled,39,126296,34,102,34
+m/spy_kids_3d_game_over,Spy Kids 3-D - Game Over,PG,"Action & Adventure, Comedy, Kids & Family, Mystery & Suspense",2003-07-25,2016-09-05,89,Dimension Films,Rotten,45,143,Spilled,25,96636,33,64,79
+m/spy_kids_all_the_time_in_the_world_in_4d,Spy Kids: All the Time in the World in 4D,PG,"Action & Adventure, Comedy, Kids & Family, Mystery & Suspense, Science Fiction & Fantasy",2011-08-19,2016-08-10,89,Weinstein Company,Rotten,22,60,Spilled,37,30681,19,13,47
+m/star_trek_11,Star Trek,PG-13,"Action & Adventure, Drama, Science Fiction & Fantasy",2009-05-07,2013-08-01,126,IMAX,Certified-Fresh,94,353,Upright,91,747806,64,333,20
+m/star_trek_nemesis,Star Trek - Nemesis,PG-13,"Action & Adventure, Science Fiction & Fantasy",2002-12-13,2013-08-01,117,Paramount Pictures,Rotten,38,169,Spilled,49,75130,38,64,105
+m/star_trek_beyond,Star Trek Beyond,PG-13,"Action & Adventure, Drama, Science Fiction & Fantasy",2016-07-22,2016-10-04,122,Paramount Pictures,Certified-Fresh,86,309,Upright,80,74549,56,266,43
+m/star_trek_generations,Star Trek Generations,PG,"Action & Adventure, Drama, Science Fiction & Fantasy",1994-11-18,2013-08-01,118,Paramount Pictures,Rotten,48,58,Spilled,57,70513,16,28,30
+m/star_trek_ii_the_wrath_of_khan,Star Trek II: The Wrath of Khan,PG,"Action & Adventure, Science Fiction & Fantasy",1982-06-04,2013-08-01,113,Paramount Pictures,Certified-Fresh,88,64,Upright,90,85511,14,56,8
+m/star_trek_iii_the_search_for_spock,Star Trek III - The Search for Spock,PG,"Action & Adventure, Science Fiction & Fantasy",1984-06-01,2013-08-01,105,Paramount Pictures,Certified-Fresh,79,48,Upright,61,64677,10,38,10
+m/star_trek_into_darkness,Star Trek Into Darkness,PG-13,Science Fiction & Fantasy,2013-05-16,2015-05-14,132,Paramount,Certified-Fresh,84,292,Upright,89,312836,57,246,46
+m/star_trek_iv_the_voyage_home,Star Trek IV - The Voyage Home,PG,"Action & Adventure, Comedy, Science Fiction & Fantasy",1986-11-26,2013-08-01,118,Paramount Pictures,Certified-Fresh,81,43,Upright,81,66858,10,35,8
+m/star_trek_v_the_final_frontier,Star Trek V - The Final Frontier,PG,"Action & Adventure, Science Fiction & Fantasy",1989-06-09,2013-08-01,106,Paramount Pictures,Rotten,21,48,Spilled,24,58600,11,10,38
+m/star_trek_vi_the_undiscovered_country,Star Trek VI - The Undiscovered Country,PG,"Action & Adventure, Mystery & Suspense, Science Fiction & Fantasy",1991-12-03,2013-08-01,109,Paramount Pictures,Certified-Fresh,82,57,Upright,83,63132,12,47,10
+m/star_trek_first_contact,Star Trek: First Contact,PG-13,"Action & Adventure, Science Fiction & Fantasy",1996-11-22,2013-08-01,110,Paramount Pictures,Certified-Fresh,92,60,Upright,89,100680,16,55,5
+m/star_trek_insurrection,Star Trek: Insurrection,PG,"Action & Adventure, Science Fiction & Fantasy",1998-12-11,2013-08-01,98,Paramount Pictures,Rotten,54,72,Spilled,44,62854,15,39,33
+m/star_trek_the_motion_picture,Star Trek: The Motion Picture,G,"Action & Adventure, Mystery & Suspense, Science Fiction & Fantasy",1979-12-07,2013-08-01,132,Paramount Home Video,Rotten,41,41,Spilled,42,66012,10,17,24
+m/star_wars_episode_i_the_phantom_menace,Star Wars: Episode I - The Phantom Menace,PG,"Cult Movies, Kids & Family, Science Fiction & Fantasy",1999-05-09,2015-04-10,133,20th Century Fox,Rotten,52,232,Spilled,59,1209920,62,121,111
+m/star_wars_episode_ii_attack_of_the_clones,Star Wars: Episode II - Attack of the Clones,PG,"Cult Movies, Science Fiction & Fantasy",2002-05-16,2015-04-10,143,20th Century Fox,Fresh,65,253,Spilled,56,854513,53,165,88
+m/star_wars_episode_iii_revenge_of_the_sith,Star Wars: Episode III - Revenge of the Sith,PG-13,"Action & Adventure, Drama, Science Fiction & Fantasy",2005-05-19,2015-04-10,140,20th Century Fox,Certified-Fresh,80,299,Upright,66,33683838,59,239,60
+m/star_wars,Star Wars: Episode IV - A New Hope,PG,"Action & Adventure, Drama, Science Fiction & Fantasy",1977-05-25,2016-10-10,121,20th Century Fox,Certified-Fresh,92,130,Upright,96,862692,45,120,10
+m/empire_strikes_back,Star Wars: Episode V - The Empire Strikes Back,PG,"Action & Adventure, Drama, Science Fiction & Fantasy",1980-06-20,2015-04-10,124,Twentieth Century Fox,Certified-Fresh,94,103,Upright,97,1058000,29,97,6
+m/star_wars_episode_vi_return_of_the_jedi,Star Wars: Episode VI - Return of the Jedi,PG,"Action & Adventure, Drama, Science Fiction & Fantasy",1983-05-25,2015-04-10,133,Twentieth Century Fox,Certified-Fresh,82,95,Upright,94,1013494,28,78,17
+m/star_wars_episode_vii_the_force_awakens,Star Wars: Episode VII - The Force Awakens,PG-13,"Action & Adventure, Science Fiction & Fantasy",2015-12-18,2016-04-01,136,Walt Disney Pictures,Certified-Fresh,92,437,Upright,86,234743,64,404,33
+m/clone_wars,Star Wars: The Clone Wars,PG,"Action & Adventure, Animation, Science Fiction & Fantasy",2008-08-15,2016-12-05,98,Warner Bros. Pictures,Rotten,18,171,Spilled,39,163846,40,31,140
+m/star_wars_the_last_jedi,Star Wars: The Last Jedi,PG-13,"Action & Adventure, Drama, Science Fiction & Fantasy",2017-12-15,2018-03-11,152,Walt Disney Pictures,Certified-Fresh,90,473,Spilled,43,221287,62,427,46
+m/star_wars_the_rise_of_skywalker,Star Wars: The Rise of Skywalker,PG-13,"Action & Adventure, Science Fiction & Fantasy",2019-12-20,2019-12-20,142,Walt Disney Pictures,Rotten,51,496,,86,98269,56,252,244
+m/the_birth_of_a_nation_2016,The Birth of a Nation,R,Drama,2016-10-07,2016-12-21,114,Fox Searchlight Pictures,Certified-Fresh,72,265,Upright,71,15981,55,193,73
+m/bourne_identity,The Bourne Identity,PG-13,"Action & Adventure, Mystery & Suspense",2002-06-14,2015-07-22,113,Universal Pictures,Certified-Fresh,83,192,Upright,93,965561,41,160,32
+m/the_bourne_legacy,The Bourne Legacy,PG-13,"Action & Adventure, Mystery & Suspense",2012-08-10,2015-07-22,135,Universal Pictures,Rotten,55,230,Spilled,58,282109,51,126,104
+m/bourne_supremacy,The Bourne Supremacy,PG-13,"Action & Adventure, Drama, Mystery & Suspense",2004-07-23,2015-11-17,108,Universal Pictures,Certified-Fresh,82,197,Upright,90,708774,43,161,36
+m/breakfast_club,The Breakfast Club,R,"Comedy, Drama",1985-05-15,2012-06-15,92,Universal Pictures,Certified-Fresh,89,65,Upright,92,556679,15,58,7
+m/the_conjuring,The Conjuring,R,"Horror, Mystery & Suspense",2013-07-19,2015-07-09,111,Warner Bros. Pictures,Certified-Fresh,86,223,Upright,83,159386,51,191,32
+m/the_devil_wears_prada,The Devil Wears Prada,PG-13,"Comedy, Drama",2006-06-30,2014-11-25,109,20th Century Fox,Certified-Fresh,75,196,Upright,76,571875,48,147,49
+m/the_edge_of_seventeen,The Edge of Seventeen,R,"Comedy, Drama",2016-11-18,2017-01-31,105,STX Entertainment,Certified-Fresh,94,212,Upright,83,27408,44,199,13
+m/the_girl_on_the_train_2016,The Girl on the Train,R,"Drama, Mystery & Suspense",2016-10-07,2017-01-03,112,Universal Pictures,Rotten,44,304,Spilled,49,34463,57,134,170
+m/the_girl_with_the_dragon_tattoo,The Girl with the Dragon Tattoo,R,"Drama, Mystery & Suspense",2011-12-20,2013-09-03,158,Sony Pictures,Certified-Fresh,86,249,Upright,86,119013,50,215,34
+m/the_giver,The Giver,PG-13,"Drama, Science Fiction & Fantasy",2014-08-15,2014-11-14,97,The Weinstein Company,Rotten,35,167,Spilled,55,56210,42,58,109
+m/godfather,The Godfather,R,Drama,1972-03-24,2013-08-01,177,Paramount Pictures,Certified-Fresh,98,99,Upright,98,733939,24,97,2
+m/the_great_gatsby_2013,The Great Gatsby,PG-13,"Drama, Romance",2013-05-10,2015-12-14,142,Warner Bros. Pictures,Rotten,48,297,Upright,67,209856,57,143,155
+m/the_hate_u_give,The Hate U Give,PG-13,Drama,2018-10-19,2019-01-08,133,20th Century Fox,Certified-Fresh,97,220,Upright,83,4416,40,213,7
+m/hobbit,The Hobbit,PG-13,"Animation, Kids & Family, Science Fiction & Fantasy, Special Interest, Television",1978-01-01,2014-08-31,78,Warner Bros. Pictures,Fresh,69,16,Upright,65,68971,0,11,5
+m/the_hunger_games,The Hunger Games,PG-13,"Drama, Mystery & Suspense, Science Fiction & Fantasy",2012-03-23,2016-09-09,142,Lionsgate,Certified-Fresh,84,310,Upright,81,902701,57,261,49
+m/the_hunger_games_catching_fire,The Hunger Games: Catching Fire,PG-13,"Action & Adventure, Science Fiction & Fantasy",2013-11-22,2016-08-26,146,Lionsgate Films,Certified-Fresh,90,290,Upright,89,424372,62,260,30
+m/the_hunger_games_mockingjay_part_1,The Hunger Games: Mockingjay - Part 1,PG-13,"Action & Adventure, Drama, Science Fiction & Fantasy",2014-11-21,2016-08-26,123,Lionsgate Films,Fresh,69,298,Upright,71,246990,57,205,94
+m/the_hunger_games_mockingjay_part_2,The Hunger Games: Mockingjay - Part 2,PG-13,"Action & Adventure, Drama, Science Fiction & Fantasy",2015-11-20,2016-03-08,136,Lionsgate Films,Fresh,69,288,Upright,66,201337,53,200,88
+m/the_man_from_uncle,The Man From U.N.C.L.E.,PG-13,"Action & Adventure, Comedy, Mystery & Suspense",2015-08-14,2016-06-28,116,Warner Bros. Pictures,Fresh,67,288,Upright,73,48033,48,195,94
+m/matrix,The Matrix,R,"Action & Adventure, Science Fiction & Fantasy",1999-03-31,2009-01-01,136,Warner Bros. Pictures,Certified-Fresh,88,154,Upright,85,33324202,37,135,19
+m/the_maze_runner,The Maze Runner,PG-13,"Action & Adventure, Mystery & Suspense, Science Fiction & Fantasy",2014-09-19,2014-12-02,113,20th Century Fox,Fresh,65,171,Upright,68,94389,42,111,60
+m/the_perks_of_being_a_wallflower,The Perks of Being a Wallflower,PG-13,Drama,2012-09-21,2015-11-21,103,Lionsgate Films,Certified-Fresh,86,166,Upright,89,138915,46,143,23
+m/the_purge,The Purge,R,"Mystery & Suspense, Science Fiction & Fantasy",2013-06-07,2015-11-04,85,Universal Pictures,Rotten,40,154,Spilled,36,96658,38,61,93
+m/the_twilight_saga_breaking_dawn_part_1,The Twilight Saga: Breaking Dawn Part 1,PG-13,"Mystery & Suspense, Science Fiction & Fantasy, Romance",2011-11-18,2015-11-21,117,Summit Entertainment,Rotten,25,209,Upright,60,186763,50,52,157
+m/the_twilight_saga_breaking_dawn_part_2,The Twilight Saga: Breaking Dawn Part 2,PG-13,"Action & Adventure, Drama, Science Fiction & Fantasy, Romance",2012-11-15,2015-11-21,115,Lionsgate/Summit Entertainment,Rotten,49,195,Upright,70,293267,46,96,99
+m/1210749-eclipse,The Twilight Saga: Eclipse,PG-13,"Drama, Science Fiction & Fantasy, Romance",2010-06-30,2015-11-21,124,Summit Entertainment,Rotten,48,245,Upright,60,333820,52,118,127
+m/twilight_saga_new_moon,The Twilight Saga: New Moon,PG-13,"Horror, Mystery & Suspense, Science Fiction & Fantasy, Romance",2009-11-20,2015-11-21,130,Summit Entertainment,Rotten,28,228,Upright,61,577921,57,64,164
+m/toy_story,Toy Story,G,"Animation, Comedy, Kids & Family",1995-11-22,2015-11-22,80,Buena Vista,Certified-Fresh,100,90,Upright,92,1109209,28,90,0
+m/wall_e,WALL-E,G,"Action & Adventure, Animation, Science Fiction & Fantasy",2008-06-27,2015-11-22,97,Walt Disney Pictures,Certified-Fresh,95,259,Upright,90,598342,53,247,12
+m/whiplash_2014,Whiplash,R,Drama,2014-10-10,2016-09-08,106,Sony Pictures Classics,Certified-Fresh,94,296,Upright,94,70212,67,277,19
+m/white_chicks,White Chicks,PG-13,Comedy,2004-06-23,2012-05-01,108,Columbia Pictures,Rotten,15,124,Spilled,55,32691607,35,18,106
+m/white_house_down,White House Down,PG-13,"Action & Adventure, Drama",2013-06-28,2015-03-20,131,Sony Pictures,Rotten,52,201,Upright,62,127808,46,104,97
+m/wreck_it_ralph,Wreck-it Ralph,PG,"Animation, Comedy, Kids & Family",2012-11-02,2015-11-23,101,Walt Disney Pictures,Certified-Fresh,87,188,Upright,86,239038,44,163,25
+m/xmen,X-Men,PG-13,"Action & Adventure, Science Fiction & Fantasy",2000-07-14,2015-11-25,104,20th Century Fox,Certified-Fresh,81,172,Upright,83,1067758,40,140,32
+m/wolverine,X-Men Origins - Wolverine,PG-13,"Action & Adventure, Mystery & Suspense, Science Fiction & Fantasy",2009-05-01,2015-11-25,108,20th Century Fox,Rotten,37,261,Spilled,58,561615,58,97,164
+m/x_men_apocalypse,X-Men: Apocalypse,PG-13,"Action & Adventure, Science Fiction & Fantasy",2016-05-27,2016-09-09,143,20th Century Fox,Rotten,47,340,Upright,65,127764,53,159,181
+m/x_men_days_of_future_past,X-Men: Days of Future Past,PG-13,"Action & Adventure, Science Fiction & Fantasy",2014-05-23,2015-12-01,131,20th Century Fox,Certified-Fresh,90,327,Upright,91,277110,60,295,32
+m/x_men_first_class,X-Men: First Class,PG-13,"Action & Adventure, Drama, Science Fiction & Fantasy",2011-06-03,2015-11-25,126,20th Century Fox,Certified-Fresh,86,295,Upright,87,184628,56,253,42
+m/x_men_3_the_last_stand,X-Men: The Last Stand,PG-13,"Action & Adventure, Science Fiction & Fantasy",2006-05-26,2015-11-19,105,20th Century Fox,Rotten,57,238,Upright,61,1074309,50,136,102
+m/x_night_of_vengeance,X: Night of Vengeance,NR,"Art House & International, Drama, Mystery & Suspense",2011-04-08,2017-04-12,,IFC,Fresh,70,20,Spilled,37,402,3,14,6
+m/youve_got_mail,You've Got Mail,PG,"Comedy, Drama, Romance",1998-12-18,2014-07-24,119,Warner Bros. Pictures,Fresh,70,89,Upright,73,462450,22,62,27
+m/zoolander,Zoolander,PG-13,"Comedy, Special Interest",2001-09-28,2013-08-01,89,Paramount Pictures,Fresh,64,138,Upright,80,944800,33,88,50
